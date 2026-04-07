@@ -1,0 +1,9 @@
+<svg width="800" height="450" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="450" fill="#1a1919"/>
+  <rect x="30" y="30" width="740" height="390" fill="#262626" rx="12"/>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="38" fill="#84adff" text-anchor="middle" font-weight="bold">Droip</text>
+  <text x="400" y="255" font-family="Arial, sans-serif" font-size="18" fill="#adaaaa" text-anchor="middle">Website Builder</text>
+  <rect x="80" y="120" width="640" height="30" fill="#0154ca" opacity="0.2" rx="4"/>
+  <rect x="80" y="160" width="500" height="25" fill="#0154ca" opacity="0.15" rx="4"/>
+  <circle cx="700" cy="100" r="35" fill="#0154ca" opacity="0.25"/>
+</svg>
